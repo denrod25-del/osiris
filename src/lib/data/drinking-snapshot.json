@@ -16272,24 +16272,6 @@
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110049549477"
   },
   {
-    "id": "epa-CA1600605",
-    "source": "EPA",
-    "name": "BAKER COMMODITIES INC.",
-    "lat": 36.0545,
-    "lng": -119.8366,
-    "status": "Moderate",
-    "color": "#FFD700",
-    "reason": "Maximum Contaminant Level Violation",
-    "params": {
-      "populationServed": 47,
-      "violationCategories": "Maximum Contaminant Level Violation",
-      "healthFlag": "No",
-      "mrFlag": "No"
-    },
-    "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=110051099556"
-  },
-  {
     "id": "epa-CA1000602",
     "source": "EPA",
     "name": "BAKER COMMODITIES INC.",
@@ -16306,6 +16288,24 @@
     },
     "lastUpdated": null,
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110051098673"
+  },
+  {
+    "id": "epa-CA1600605",
+    "source": "EPA",
+    "name": "BAKER COMMODITIES INC.",
+    "lat": 36.0545,
+    "lng": -119.8366,
+    "status": "Moderate",
+    "color": "#FFD700",
+    "reason": "Maximum Contaminant Level Violation",
+    "params": {
+      "populationServed": 47,
+      "violationCategories": "Maximum Contaminant Level Violation",
+      "healthFlag": "No",
+      "mrFlag": "No"
+    },
+    "lastUpdated": null,
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110051099556"
   },
   {
     "id": "epa-CA3600022",
@@ -20553,7 +20553,7 @@
       "mrFlag": "No"
     },
     "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=CO0208155"
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110072353519"
   },
   {
     "id": "epa-CO0144001",
@@ -66831,7 +66831,7 @@
       "mrFlag": "No"
     },
     "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=MI2054228"
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110072352707"
   },
   {
     "id": "epa-MI2054328",
@@ -66849,7 +66849,7 @@
       "mrFlag": "No"
     },
     "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=MI2054328"
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110072352403"
   },
   {
     "id": "epa-MI2063403",
@@ -69495,7 +69495,7 @@
       "mrFlag": "No"
     },
     "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=MI2027751"
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110072352529"
   },
   {
     "id": "epa-MI2005244",
@@ -80406,24 +80406,6 @@
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110012966772"
   },
   {
-    "id": "epa-MO5190928",
-    "source": "EPA",
-    "name": "BUDGET INN",
-    "lat": 36.897800000000004,
-    "lng": -94.36869999999999,
-    "status": "Moderate",
-    "color": "#FFD700",
-    "reason": "Maximum Contaminant Level Violation | Monitoring and Reporting | Other Violation",
-    "params": {
-      "populationServed": 40,
-      "violationCategories": "Maximum Contaminant Level Violation | Monitoring and Reporting | Other Violation",
-      "healthFlag": "No",
-      "mrFlag": "No"
-    },
-    "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=110050756669"
-  },
-  {
     "id": "epa-MO3190887",
     "source": "EPA",
     "name": "BUDGET INN",
@@ -80440,6 +80422,24 @@
     },
     "lastUpdated": null,
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110052952612"
+  },
+  {
+    "id": "epa-MO5190928",
+    "source": "EPA",
+    "name": "BUDGET INN",
+    "lat": 36.897800000000004,
+    "lng": -94.36869999999999,
+    "status": "Moderate",
+    "color": "#FFD700",
+    "reason": "Maximum Contaminant Level Violation | Monitoring and Reporting | Other Violation",
+    "params": {
+      "populationServed": 40,
+      "violationCategories": "Maximum Contaminant Level Violation | Monitoring and Reporting | Other Violation",
+      "healthFlag": "No",
+      "mrFlag": "No"
+    },
+    "lastUpdated": null,
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110050756669"
   },
   {
     "id": "epa-MT0004255",
