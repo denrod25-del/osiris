@@ -8190,24 +8190,6 @@
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110069297166"
   },
   {
-    "id": "epa-AZ0407763",
-    "source": "EPA",
-    "name": "ARIZONA PROVING GROUND",
-    "lat": 33.3016,
-    "lng": -112.5104,
-    "status": "Moderate",
-    "color": "#FFD700",
-    "reason": "Monitoring Violation | Monitoring and Reporting | Other Violation | Reporting Violation | Treatment Technique Violation",
-    "params": {
-      "populationServed": 75,
-      "violationCategories": "Monitoring Violation | Monitoring and Reporting | Other Violation | Reporting Violation | Treatment Technique Violation",
-      "healthFlag": "No",
-      "mrFlag": "No"
-    },
-    "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=110051133297"
-  },
-  {
     "id": "epa-AZ0408316",
     "source": "EPA",
     "name": "ARIZONA PROVING GROUND",
@@ -8224,6 +8206,24 @@
     },
     "lastUpdated": null,
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110051021041"
+  },
+  {
+    "id": "epa-AZ0407763",
+    "source": "EPA",
+    "name": "ARIZONA PROVING GROUND",
+    "lat": 33.3016,
+    "lng": -112.5104,
+    "status": "Moderate",
+    "color": "#FFD700",
+    "reason": "Monitoring Violation | Monitoring and Reporting | Other Violation | Reporting Violation | Treatment Technique Violation",
+    "params": {
+      "populationServed": 75,
+      "violationCategories": "Monitoring Violation | Monitoring and Reporting | Other Violation | Reporting Violation | Treatment Technique Violation",
+      "healthFlag": "No",
+      "mrFlag": "No"
+    },
+    "lastUpdated": null,
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110051133297"
   },
   {
     "id": "epa-AZ0411037",
@@ -16272,24 +16272,6 @@
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110049549477"
   },
   {
-    "id": "epa-CA1000602",
-    "source": "EPA",
-    "name": "BAKER COMMODITIES INC.",
-    "lat": 36.752100000000006,
-    "lng": -119.6336,
-    "status": "Poor",
-    "color": "#FF1744",
-    "reason": "Reporting Violation | Treatment Technique Violation",
-    "params": {
-      "populationServed": 60,
-      "violationCategories": "Reporting Violation | Treatment Technique Violation",
-      "healthFlag": "Yes",
-      "mrFlag": "Yes"
-    },
-    "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=110051098673"
-  },
-  {
     "id": "epa-CA1600605",
     "source": "EPA",
     "name": "BAKER COMMODITIES INC.",
@@ -16306,6 +16288,24 @@
     },
     "lastUpdated": null,
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110051099556"
+  },
+  {
+    "id": "epa-CA1000602",
+    "source": "EPA",
+    "name": "BAKER COMMODITIES INC.",
+    "lat": 36.752100000000006,
+    "lng": -119.6336,
+    "status": "Poor",
+    "color": "#FF1744",
+    "reason": "Reporting Violation | Treatment Technique Violation",
+    "params": {
+      "populationServed": 60,
+      "violationCategories": "Reporting Violation | Treatment Technique Violation",
+      "healthFlag": "Yes",
+      "mrFlag": "Yes"
+    },
+    "lastUpdated": null,
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110051098673"
   },
   {
     "id": "epa-CA3600022",
@@ -61884,24 +61884,6 @@
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110052576066"
   },
   {
-    "id": "epa-MD1081123",
-    "source": "EPA",
-    "name": "CHURCH OF LATTER DAY SAINTS",
-    "lat": 38.512,
-    "lng": -77.0548,
-    "status": "Moderate",
-    "color": "#FFD700",
-    "reason": "Monitoring Violation",
-    "params": {
-      "populationServed": 285,
-      "violationCategories": "Monitoring Violation",
-      "healthFlag": "No",
-      "mrFlag": "No"
-    },
-    "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=110052642574"
-  },
-  {
     "id": "epa-MD1121290",
     "source": "EPA",
     "name": "CHURCH OF LATTER DAY SAINTS",
@@ -61918,6 +61900,24 @@
     },
     "lastUpdated": null,
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110052669411"
+  },
+  {
+    "id": "epa-MD1081123",
+    "source": "EPA",
+    "name": "CHURCH OF LATTER DAY SAINTS",
+    "lat": 38.512,
+    "lng": -77.0548,
+    "status": "Moderate",
+    "color": "#FFD700",
+    "reason": "Monitoring Violation",
+    "params": {
+      "populationServed": 285,
+      "violationCategories": "Monitoring Violation",
+      "healthFlag": "No",
+      "mrFlag": "No"
+    },
+    "lastUpdated": null,
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110052642574"
   },
   {
     "id": "epa-MD1120005",
@@ -106542,24 +106542,6 @@
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110050507215"
   },
   {
-    "id": "epa-NC0180634",
-    "source": "EPA",
-    "name": "ANTIOCH BAPTIST CHURCH",
-    "lat": 35.6819,
-    "lng": -80.5373,
-    "status": "Moderate",
-    "color": "#FFD700",
-    "reason": "Monitoring Violation",
-    "params": {
-      "populationServed": 40,
-      "violationCategories": "Monitoring Violation",
-      "healthFlag": "No",
-      "mrFlag": "No"
-    },
-    "lastUpdated": null,
-    "url": "https://echo.epa.gov/detailed-facility-report?fid=110052416658"
-  },
-  {
     "id": "epa-NC0424777",
     "source": "EPA",
     "name": "ANTIOCH BAPTIST CHURCH",
@@ -106576,6 +106558,24 @@
     },
     "lastUpdated": null,
     "url": "https://echo.epa.gov/detailed-facility-report?fid=110050775443"
+  },
+  {
+    "id": "epa-NC0180634",
+    "source": "EPA",
+    "name": "ANTIOCH BAPTIST CHURCH",
+    "lat": 35.6819,
+    "lng": -80.5373,
+    "status": "Moderate",
+    "color": "#FFD700",
+    "reason": "Monitoring Violation",
+    "params": {
+      "populationServed": 40,
+      "violationCategories": "Monitoring Violation",
+      "healthFlag": "No",
+      "mrFlag": "No"
+    },
+    "lastUpdated": null,
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=110052416658"
   },
   {
     "id": "epa-NC0392045",
